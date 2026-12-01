@@ -34,3 +34,7 @@ The workflow in `.github/workflows/release.yml` builds the zip (rules in `.pkgme
 
 ## Credits
 - Housing decor data: Vamoose's Housing Decor Guide (VamooseAddons/housing-decor-guide, MIT licence), state of 2026-10-26.
+
+## Information
+
+**Created by Seviath** — X (art): <https://x.com/SnakeSeviath> · <https://x.com/SMadNa5>
